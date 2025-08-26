@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb3Zycm9tNm02ZWlsNTZvY284dGJpZTZtd2phZG5sZ3VxbHRyb3JqbSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/k2VKaO9QITTLVxtWa1/giphy.gif" width="200" alt="DNA Animation">
+  <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bzFibmVhYTBsZjF3MGdiN202bG1kM3lleXhoNTNlMXp3azlrd3N6YiZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/QdGgf33aVEWqwZRU3l/giphy.gif" width="200" alt="DNA Animation">
 </p>
 
 ---
